@@ -1,8 +1,8 @@
 {
-  "latest_version": "0.7.1",
-  "download_url": "https://github.com/AlwhalesJointResearchTeam/CodeCrafter0308-AlwhalesJointResearchTeam-Senselab-Release/raw/main/SenseLabSetup_v0.7.1.exe",
-  "sha256": "41DB33D251B8AC36C857BF31F3E78C3EAF576958267466609F2BA9F558B1EEE3",
-  "release_notes": "修复 V0.7 启动时 QtGui DLL 加载失败。打包时排除其他工具的同名 ICU 库，使用 Windows 系统 ICU。保留统一激励设置和串口协议。已通过真实 EXE 启动检查及 114 项回归测试。",
+  "latest_version": "0.7.3",
+  "download_url": "https://github.com/AlwhalesJointResearchTeam/CodeCrafter0308-AlwhalesJointResearchTeam-Senselab-Release/raw/main/SenseLabSetup_v0.7.3.exe",
+  "sha256": "74E7C6083BCFB0C86F1615A382B0E566709FF53589CEF415CF2339D5282613C4",
+  "release_notes": "新增 Module 菜单。BioFlex 支持通过蓝牙设置 CV 连续扫描和 IT 定时测量，可独立启停 ECG。Dielectric Excitation 保留原有扫频和加热设置。绘图时可按收到的字段选择 Y 键。ZJU-BioFlex 需配套固件，安装包仅更新 Windows 软件。",
   "mandatory": false,
   "patches": []
 }
